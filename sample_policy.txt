@@ -1,0 +1,5 @@
+Sample Return Policy
+
+Returns are accepted within 30 days of delivery. Items must be unused and in their original packaging. Refunds are processed within 5 to 7 business days after the returned item is inspected.
+
+This file is included as a safe demo document. Upload it into DocuMind AI to test the question-answering flow.

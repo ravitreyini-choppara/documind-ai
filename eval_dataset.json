@@ -1,0 +1,35 @@
+[
+  {
+    "id": "policy-01",
+    "question": "How long is the standard return window?",
+    "documents": [
+      {
+        "source": "sample_policy.txt",
+        "text": "Returns are accepted within 30 days of delivery. Items must be unused and in their original packaging. Refunds are processed within 5 to 7 business days after the returned item is inspected."
+      }
+    ],
+    "expected_facts": ["30 days after delivery", "unused", "original packaging"]
+  },
+  {
+    "id": "policy-02",
+    "question": "How long do refunds take after inspection?",
+    "documents": [
+      {
+        "source": "sample_policy.txt",
+        "text": "Returns are accepted within 30 days of delivery. Items must be unused and in their original packaging. Refunds are processed within 5 to 7 business days after the returned item is inspected."
+      }
+    ],
+    "expected_facts": ["5 to 7 business days", "after inspection"]
+  },
+  {
+    "id": "policy-03",
+    "question": "Does this policy allow returns after 90 days?",
+    "documents": [
+      {
+        "source": "sample_policy.txt",
+        "text": "Returns are accepted within 30 days of delivery. Items must be unused and in their original packaging."
+      }
+    ],
+    "expected_facts": ["No", "30 days"]
+  }
+]
